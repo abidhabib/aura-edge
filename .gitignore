@@ -1,0 +1,15 @@
+# build output (the .exe is published on the Releases page)
+*.exe
+*.o
+# local backups of older versions
+v1/
+v2/
+# generated test and render files
+qa/assets/
+qa/out/
+launch/out/
+launch/tmp/
+launch/*.wav
+launch/wave.png
+launch/cues.json
+__pycache__/
